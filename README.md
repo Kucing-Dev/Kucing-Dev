@@ -23,7 +23,7 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 
 ## 🛠️ Ethical Hacking & CyberSecurity
 
-<p align="center">
+<!--<p align="center">
   <img src="https://cdn.simpleicons.org/kalilinux" width="40" />
   <img src="https://cdn.simpleicons.org/metasploit" width="40" />
   <img src="https://cdn.simpleicons.org/burpsuite" width="40" />
@@ -38,12 +38,50 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
   <img src="https://cdn.simpleicons.org/torproject" width="40" />
   <img src="https://cdn.simpleicons.org/elastic" width="40" />
   <img src="https://cdn.simpleicons.org/kibana" width="40" />
+</p>-->
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/kalilinux/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/metasploit/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/burpsuite/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/wireshark/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/owasp/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/tryhackme/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/hackthebox/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/cloudflare/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/virustotal/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/splunk/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/openvpn/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/torproject/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/elastic/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/kibana/FF69B4" width="40" />
 </p>
 
 ## Software engineer & mobile development 
 
-<p align="center">
+<!--<p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,azure,react,tailwind,bootstrap,nodejs,npm,vscode,gcp,idea,pycharm,replit,stackoverflow,sublime,aws" />
+</p>-->
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/docker/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/git/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/github/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/gitlab/FF69B4" width="40" />
+  <img src="https://api.iconify.design/mdi/microsoft-azure.svg?color=%23FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/react/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/tailwindcss/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/bootstrap/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/nodedotjs/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/npm/FF69B4" width="40" />
+  <img src="https://api.iconify.design/mdi/microsoft-visual-studio-code.svg?color=%23FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/googlecloud/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/intellijidea/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/pycharm/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/replit/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/stackoverflow/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/sublimetext/FF69B4" width="40" />
+  <img src="https://api.iconify.design/mdi/aws.svg?color=%23FF69B4" width="40" />
 </p>
 
 ## Programming Language
@@ -98,10 +136,6 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 ![Streak](https://streak-stats.demolab.com?user=Kucing-Dev&theme=radical)
 <!--### Roadmap on progres
 [![roadmap.sh](https://roadmap.sh/card/tall/6835f19bcf080f2a32431ccf?variant=dark)](https://roadmap.sh)-->
-
-
-
-
 
 
 
