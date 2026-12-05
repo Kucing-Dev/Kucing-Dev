@@ -98,8 +98,16 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 
 ## System Operation
 
-<p align="center">
+<!--<p align="center">
   <img src="https://skillicons.dev/icons?i=windows,kali,debian,ubuntu,mint" />
+</p>-->
+
+<p align="center">
+  <img src="https://api.iconify.design/mdi/microsoft-windows.svg?color=%23FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/kalilinux/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/debian/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/ubuntu/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/linuxmint/FF69B4" width="40" />
 </p>
 
 ## Social Media
