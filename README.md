@@ -122,21 +122,6 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
   <img src="https://cdn.simpleicons.org/discord/FF69B4" width="40" />
 </p>
 
-<!--<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kucing-Dev&show_icons=true&theme=tokyonight" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kucing-Dev&layout=compact&theme=tokyonight" width="300"/>
-</p>-->
-
-<p align="left">
-  <img src="https://media.tenor.com/4ljsTvme6UEAAAAi/bubu-dudu-sseeyall.gif" width="50"/> 
-
-![](https://github-contributor-stats.vercel.app/api?username=Kucing-Dev&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kucing-Dev&theme=algolia)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kucing-Dev&theme=algolia) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kucing-Dev&theme=algolia)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kucing-Dev&theme=algolia) ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kucing-Dev&theme=algolia&utcOffset=8)
-
 
 <!--## 📊 GitHub Stats
 ![Stats](https://github-readme-stats.vercel.app/api?username=Kucing-Dev&show_icons=true&theme=tokyonight)-->
@@ -153,4 +138,10 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 [![roadmap.sh](https://roadmap.sh/card/tall/6835f19bcf080f2a32431ccf?variant=dark)](https://roadmap.sh)-->
 
 
+![](https://github-contributor-stats.vercel.app/api?username=Kucing-Dev&limit=5&theme=default&combine_all_yearly_contributions=true)
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Kucing-Dev&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kucing-Dev&theme=default) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kucing-Dev&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kucing-Dev&theme=default) ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kucing-Dev&theme=default&utcOffset=8)
 
+![](https://github-contributor-stats.vercel.app/api?username=Kucing-Dev&limit=5&theme=default&combine_all_yearly_contributions=true)
+ 
