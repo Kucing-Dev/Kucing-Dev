@@ -111,8 +111,15 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 </p>
 
 ## Social Media
-<p align="center">
+<!--<p align="center">
   <img src="https://skillicons.dev/icons?i=instagram,linkedin,twitter,discord" />
+</p>-->
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/instagram/FF69B4" width="40" />
+  <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23FF69B4" width="40" />
+  <img src="https://api.iconify.design/mdi/twitter.svg?color=%23FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/discord/FF69B4" width="40" />
 </p>
 
 <!--<p align="center">
