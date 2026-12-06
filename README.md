@@ -87,13 +87,14 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 ## Programming Language
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,kotlin,rust,html,css&theme=dark" />
-</p>
-
-## Design grafis tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,ai,ps,pr" />
+  <img src="https://cdn.simpleicons.org/rust/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/python/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/kotlin/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/javascript/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/go/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/c++/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/shell/FF69B4" width="40" />
+  <img src="https://cdn.simpleicons.org/c/FF69B4" width="40" />
 </p>
 
 ## System Operation
