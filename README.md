@@ -25,7 +25,8 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 - 💬 Ask me about **security Analyst ,Graphic design & Malware development**
 - ⚡ Fun fact: I like to bite my cat's tail :v
 
-## 🛠️ Ethical Hacking & CyberSecurity
+
+<img width="1672" height="941" alt="Gadis Kucing dan Etika Hacking" src="https://github.com/user-attachments/assets/d3d18a91-abac-482e-a25d-df76d7766d30" />
 
 <!--<p align="center">
   <img src="https://cdn.simpleicons.org/kalilinux" width="40" />
@@ -44,7 +45,7 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
   <img src="https://cdn.simpleicons.org/kibana" width="40" />
 </p>-->
 
-<p align="center">
+<!--<p align="center">
   <img src="https://cdn.simpleicons.org/kalilinux/FF69B4" width="40" />
   <img src="https://cdn.simpleicons.org/metasploit/FF69B4" width="40" />
   <img src="https://cdn.simpleicons.org/burpsuite/FF69B4" width="40" />
@@ -59,7 +60,9 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
   <img src="https://cdn.simpleicons.org/torproject/FF69B4" width="40" />
   <img src="https://cdn.simpleicons.org/elastic/FF69B4" width="40" />
   <img src="https://cdn.simpleicons.org/kibana/FF69B4" width="40" />
-</p>
+</p>-->
+
+
 
 ## Software engineer & mobile development 
 
