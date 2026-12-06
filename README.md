@@ -4,7 +4,11 @@
 <!--![banner](https://github.com/user-attachments/assets/4620338f-1319-4b21-a2a5-c2c118fa19ed)-->
 
 
-![BG](https://github.com/user-attachments/assets/2da48541-e494-4907-813c-2d107edae54b)
+<!--![BG](https://github.com/user-attachments/assets/2da48541-e494-4907-813c-2d107edae54b)-->
+<p align="center">
+  <img width="650" height="550" alt="Thank" src="https://github.com/user-attachments/assets/5f9aa4ce-8e2f-43e0-8e31-8eb5acd34cc2" />
+</p>
+
 ---
 
 
