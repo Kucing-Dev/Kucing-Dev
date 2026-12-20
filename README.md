@@ -146,5 +146,4 @@ I'm a passionate developer and cybersecurity enthusiast with a strong interest i
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Kucing-Dev&theme=default) ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kucing-Dev&theme=default)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kucing-Dev&theme=default) ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Kucing-Dev&theme=default&utcOffset=8)
 
-![](https://github-contributor-stats.vercel.app/api?username=Kucing-Dev&limit=5&theme=default&combine_all_yearly_contributions=true)
- 
+
